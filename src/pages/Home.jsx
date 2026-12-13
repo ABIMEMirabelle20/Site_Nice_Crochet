@@ -97,21 +97,6 @@ const craftValues = [
   { title: 'Séries limitées, uniques', desc: "Peu d’exemplaires, jamais de production de masse." },
 ];
 
-// Chiffres repris tels quels du site d'origine : à vérifier.
-const figures = [
-  { value: '100 %', label: 'Fait main' },
-  { value: '4,9', label: 'Note moyenne' },
-  { value: '+200', label: 'Clientes conquises' },
-];
-
-// Témoignages repris tels quels du site d'origine : à vérifier.
-const testimonialsData = [
-  { text: "Les créations de Nice Création sont incroyables ! Raffinées, élégantes, et faites avec amour.", author: 'Aïcha B.' },
-  { text: "Commande reçue très rapidement. Service top et qualité parfaitement au rendez-vous. Je recommande !", author: 'Mariam T.' },
-  { text: "Un cadeau pour ma compagne qui a fait sensation. Le souci du détail est impressionnant.", author: 'Kévin A.' },
-  { text: "Ma robe sur mesure est exactement ce que j’avais imaginé, en encore mieux. Une vraie pépite béninoise.", author: 'Fatou D.' },
-];
-
 const processSteps = [
   { title: 'Choisir', sub: 'Collection ou sur-mesure' },
   { title: 'Personnaliser', sub: 'Taille, couleur, mesures' },
@@ -346,35 +331,6 @@ export default function Home({ goTo, addToCart }) {
               Découvrir les formations
             </button>
           </div>
-        </div>
-      </section>
-
-      {/* ================= CE QU'ON EN DIT ================= */}
-      <section className="h-section h-voices" aria-labelledby="h-voices-title">
-        <div className="container">
-          <h2 id="h-voices-title">Ce qu’on en dit</h2>
-
-          <dl className="h-figures">
-            {figures.map((f) => (
-              <div className="h-figure" key={f.label}>
-                <dt>{f.label}</dt>
-                <dd className="num">{f.value}</dd>
-              </div>
-            ))}
-          </dl>
-
-          <ul className="h-quotes">
-            {testimonialsData.map((t) => (
-              <li key={t.author}>
-                <figure className="h-quote">
-                  <blockquote>
-                    <p>« {t.text.replace(/ ([!?:;])/g, '\u00a0$1')} »</p>
-                  </blockquote>
-                  <figcaption>{t.author}</figcaption>
-                </figure>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 

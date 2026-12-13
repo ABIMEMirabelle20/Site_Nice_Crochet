@@ -87,12 +87,8 @@ export default function Collection({
       {/* HERO */}
       <div className="collection-hero">
         <div>
-          <div className="section-label">
-            Artisanat & élégance
-          </div>
-
           <h1>
-            Notre <em>Collection</em>
+            Notre Collection
           </h1>
         </div>
 
@@ -221,20 +217,16 @@ export default function Collection({
         <div className="special-request-grid">
           <div className="special-request-content">
             <div className="special-request-heading">
-              <div className="section-label">
-                Création sur mesure
-              </div>
             </div>
 
             <h2>
-              Une pièce <em>unique</em> en tête ?
+              Une pièce unique en tête ?
             </h2>
 
             <p>
               Vous avez une idée qui ne figure pas dans la
               collection ? Décrivez-la directement dans votre
-              demande — vous pourrez aussi joindre une photo
-              d'inspiration.
+              demande, et joignez si besoin une photo d'inspiration.
             </p>
 
             <button
@@ -275,7 +267,7 @@ export default function Collection({
         </div>
       </section>
 
-      <FooterSimple text="Fait main au Bénin" />
+      <FooterSimple />
     </div>
   );
 }

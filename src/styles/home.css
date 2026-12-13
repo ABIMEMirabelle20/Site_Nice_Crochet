@@ -318,7 +318,7 @@
 
 /* Palette 2 « Pelote » : un pastel par section, jamais deux pastels côte à côte. */
 .h-atelier { background: var(--color-rose); }
-.h-process { background: var(--color-sky); padding-bottom: var(--section-gap-s); }
+.h-process { background: var(--color-paper); padding-top: var(--section-gap); padding-bottom: var(--section-gap); }
 /* Plus de grand aplat foncé : le bandeau sur-mesure passe en rose, texte nuit. */
 .band--indigo { background: var(--color-sun); color: var(--color-ink); }
 .band--indigo h2, .band--indigo .lead { color: var(--color-ink); }
@@ -375,3 +375,7 @@
   .h-cat-name { font-size: var(--text-lg); }
 }
 .h-product-media .h-product-mark { position: static; width: 88px; height: auto; max-width: 40%; }
+@media (max-width: 40rem) {
+  .page.home { padding-top: 64px; }
+  .h-hero { min-height: calc(100svh - 64px); min-height: max(520px, calc(100svh - 64px)); }
+}

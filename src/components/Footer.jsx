@@ -144,7 +144,6 @@ export function FooterFull({ goTo }) {
 
         <div className="sf-bottom">
           <span>© 2026 Nice Création. Tous droits réservés.</span>
-          <span>Fait main au Bénin.</span>
         </div>
       </div>
     </footer>
@@ -156,7 +155,7 @@ export function FooterSimple({ text }) {
     <footer className="site-footer site-footer--simple">
       <div className="container sf-bottom">
         <span>© 2026 Nice Création. Tous droits réservés.</span>
-        <span>{text}</span>
+        {text && <span>{text}</span>}
       </div>
     </footer>
   );

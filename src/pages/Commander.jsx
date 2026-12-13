@@ -24,13 +24,13 @@ const DELAIS = [
     id: 'urgent',
     label: 'Urgent (3 à 5 jours)',
     majoration: 0.15,
-    note: '+15% — travail accéléré',
+    note: '+15 %, travail accéléré',
   },
   {
     id: 'tres-urgent',
     label: 'Très urgent (24 à 48h)',
     majoration: 0.3,
-    note: '+30% — veilles et heures supplémentaires',
+    note: '+30 %, veilles et heures supplémentaires',
   },
 ];
 
@@ -747,12 +747,8 @@ ${livraisonLine}`;
       <div className="order-hero-wrap">
         <div className="order-hero-inner">
 
-          <div className="section-label">
-            Boutique Nice Crochet
-          </div>
-
           <h1>
-            Ma <em>commande</em>
+            Ma commande
           </h1>
 
           <p>
@@ -978,7 +974,7 @@ ${livraisonLine}`;
                             }
                           >
                             <option value="">
-                              — Sélectionner —
+                              Sélectionner
                             </option>
 
                             <option>
@@ -1108,7 +1104,6 @@ ${livraisonLine}`;
             specialRequest ? 'is-active' : ''
           }`}>
             <div className="order-section-title">
-              <div className="os-num">★</div>
               Création spéciale
             </div>
 

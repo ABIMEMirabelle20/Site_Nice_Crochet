@@ -1983,3 +1983,81 @@ footer::before{
 }
 .product-img-wrap .product-placeholder .product-mark{width:80px;height:auto;object-fit:contain;transform:none}
 .product-card.is-expanded .product-img-wrap .product-mark{width:120px}
+
+/* ═════ Unslop : un seul style de bouton et de carte, comme l'accueil ═════
+   Angles droits, filets fins, aucune ombre ni dégradé. Les ronds (puces,
+   radios, pastilles de couleur) gardent leur forme. */
+.btn,.btn-fill,.btn-outline-light,.formation-cta,.filter-btn,.creation-cta,
+.special-upload-remove,.footer-newsletter input{border-radius:0;box-shadow:none}
+.btn-fill,.formation-cta{background:var(--chocolate);background-image:none;color:var(--cream);border:1px solid var(--chocolate)}
+.btn-fill:hover,.formation-cta:hover{background:var(--chocolate-light);border-color:var(--chocolate-light);transform:none;box-shadow:none}
+.btn:not(.btn-fill){background:transparent;border:1px solid var(--chocolate);color:var(--text)}
+.btn:not(.btn-fill):hover{background:#FBE4EE}
+.btn,.formation-cta{min-height:48px;padding:0 1.5rem;font-weight:500;transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+.btn:active,.formation-cta:active{transform:scale(.98)}
+.btn::before,.btn::after,.formation-cta::before,.formation-cta::after{display:none}
+
+.formation-card-new,.about-value,.sidebar-card,.cart-item-card,.cart-sidebar-item,
+.special-request-card,.testimonial-card,.lookbook-tile,.formation-includes,
+.special-upload-zone,.special-upload-preview,.special-upload-note,.swatch-custom-input,
+.form-group input,.form-group select,.form-group textarea,.swatch{border-radius:0}
+.formation-card-new,.formation-card-new:hover,.about-value,.sidebar-card,.cart-item-card,.cart-item-card:hover,
+.cart-sidebar-item,.special-request-card,.special-request-section.is-active,.product-card,.product-card:hover{box-shadow:none;transform:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{box-shadow:none;outline:2px solid var(--chocolate);outline-offset:-1px}
+.sidebar-card,.cart-item-card,.special-request-info,.formation-includes{background-image:none}
+.special-request-info{clip-path:none}
+.nav-cart-badge{border-radius:999px}
+
+/* Titres : une seule graisse, comme l'accueil */
+.formation-hero h1,.collection-hero h1,.inscr-hero h1,.about-hero-content h1,.order-hero-inner h1,
+.about-text h2,.special-request-content h2,.inscr-form-card h2,.sidebar-card h3,.formation-card-new h3{font-family:var(--font-display);font-weight:400;letter-spacing:-0.01em}
+.formation-hero h1,.collection-hero h1,.inscr-hero h1,.about-hero-content h1,.order-hero-inner h1{font-size:clamp(2.5rem,5vw,4rem);line-height:1.05;color:var(--text)}
+
+/* À propos : photo portrait simple, étapes sur filet, valeurs en liste */
+.about-visual-frame{border-radius:0;border:0;box-shadow:none;aspect-ratio:3/4}
+.timeline{gap:0;border-top:1px solid var(--chocolate);margin:2.5rem 0}
+.tl-item{gap:1.25rem;padding:1.25rem 0;border-bottom:1px solid #EBC9D8;align-items:baseline}
+.tl-item::before{display:none}
+.tl-dot{width:auto;height:auto;flex:0 0 1.5rem;background:none;color:var(--text);border:0;border-radius:0;box-shadow:none;font-size:1.25rem;font-variant-numeric:tabular-nums;display:block}
+.about-values{gap:0 2rem;margin-bottom:2.5rem}
+.about-value{padding:1rem 0;background:none;border:0;border-top:1px solid #EBC9D8;text-align:left}
+.about-value h4{font-family:var(--font-body);font-weight:500;font-size:1rem;margin-bottom:.25rem}
+.about-value p{font-size:.9rem}
+
+/* Formations : cartes plates, un pastel par niveau, niveau en texte */
+.formations-grid-new{align-items:stretch}
+.formation-card-new{border:1px solid var(--chocolate);background:var(--white);overflow:hidden}
+.formation-card-header::before,.formation-card-header::after{display:none}
+.fc-level1 .formation-card-header{background:#F2B7D3}
+.fc-level2 .formation-card-header{background:#B6D2F9}
+.fc-level3 .formation-card-header{background:#F4E194}
+.formation-card-header{border-bottom:1px solid var(--chocolate)}
+.formation-level-tag,.fc-level1 .formation-level-tag,.fc-level2 .formation-level-tag,.fc-level3 .formation-level-tag{background:none;color:var(--text);padding:0;border-radius:0;font-size:.9rem;font-weight:500;margin-bottom:.75rem}
+.formation-card-header h3{font-size:1.5rem;line-height:1.15;color:var(--text)}
+.formation-includes{background:none;border:0;border-top:1px solid #EBC9D8;margin:0 2rem;padding:1.25rem 0}
+.formation-includes li::before{width:12px;height:7px;border-radius:0;background:none;border-left:1.5px solid var(--text);border-bottom:1.5px solid var(--text);transform:rotate(-45deg) translateY(-2px)}
+.formation-includes strong{font-weight:500}
+.btn-inscr{width:100%;justify-content:center}
+
+/* Inscription : vrais boutons radio sur des lignes à filet */
+.section-radio,.section-radio:hover{padding:0;margin:.5rem 0 2rem;border:0;border-radius:0;background:none;box-shadow:none}
+.section-radio > label{font-family:var(--font-body);font-size:1rem;font-weight:500;border:0;padding:0;margin-bottom:.5rem}
+.section-radio .radio-group{gap:0;border-top:1px solid #EBC9D8}
+.radio-opt,.section-radio .radio-opt,.form-group .radio-opt{align-items:center;gap:.75rem;padding:.875rem 0;border:0;border-bottom:1px solid #EBC9D8;border-radius:0;background:none;box-shadow:none;transform:none}
+.radio-opt:hover,.section-radio .radio-opt:hover{background:none;transform:none;border-color:#EBC9D8}
+.radio-opt:has(input:checked),.section-radio .radio-opt:has(input:checked){background:none;border-color:#EBC9D8;font-weight:500}
+.radio-opt:has(input:checked)::before{display:none}
+.radio-opt input{display:block;width:18px;height:18px;margin:0;flex:0 0 18px;accent-color:var(--chocolate);cursor:pointer}
+.section-radio .radio-opt input{margin-top:0}
+
+/* Colonne latérale : une seule carte jaune (le récapitulatif), le reste à plat */
+.inscr-sidebar .sidebar-card{background:none;border:0;border-top:1px solid var(--chocolate);padding:1.5rem 0}
+.acompte-box,.recap-contact,.special-request-info .recap-contact{background:none;border:0;border-top:1px solid rgba(31,35,64,.2);border-radius:0;padding:1rem 0 0;margin-top:1rem}
+.pm-badge{background:none;border:1px solid rgba(31,35,64,.35);border-radius:0;letter-spacing:0;font-size:.8rem;font-weight:500}
+.step-inscr-num{background:none;color:var(--text);border:0;border-radius:0;width:1.5rem;height:auto;font-size:1rem;font-variant-numeric:tabular-nums}
+.inscr-resume-card{border-radius:0;box-shadow:none}
+body .acompte-box,body .recap-contact,body .order-recap .acompte-box,body .sidebar-card .acompte-box,body .order-recap .recap-contact{background:none;border:0;border-top:1px solid rgba(31,35,64,.2);padding:1rem 0 0;margin-top:1rem}
+.form-group .radio-opt input[type="radio"]{appearance:auto;-webkit-appearance:radio;width:18px;height:18px;min-height:0;padding:0;margin:0;border:0;background:none;flex:0 0 18px;box-shadow:none;outline-offset:2px}
+.step-inscr-text strong{letter-spacing:0;font-size:.95rem;color:var(--text);font-weight:500}
+.order-section-title .os-num{background:none;color:var(--text);border:1px solid var(--chocolate);font-variant-numeric:tabular-nums}
+@media (max-width:640px){ .page{padding-top:64px} nav{height:64px} }

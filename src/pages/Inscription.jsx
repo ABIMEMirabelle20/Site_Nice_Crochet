@@ -50,9 +50,8 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
     <div className="page active" id="page-inscription">
       <div className="inscr-hero">
         <div className="inscr-hero-inner">
-          <div className="section-label">Formulaire d'inscription</div>
-          <h1>S'inscrire à<br /><em>{formation.title}</em></h1>
-          <p>Remplissez le formulaire — nous vous confirmons votre place sous 24h</p>
+          <h1>S'inscrire à<br />{formation.title}</h1>
+          <p>Remplissez le formulaire, nous confirmons votre place sous 24 h</p>
         </div>
       </div>
 
@@ -87,7 +86,7 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
           <div className="form-group section-radio">
   <label>Votre niveau actuel en crochet</label>
   <div className="radio-group">
-              {['Débutant absolu — je n\'ai jamais fait de crochet', 'J\'ai quelques bases, je veux progresser', 'Intermédiaire — je maîtrise les points de base', 'Avancé — je cherche à me perfectionner'].map((opt) => (
+              {['Débutant absolu, je n\'ai jamais fait de crochet', 'J\'ai quelques bases, je veux progresser', 'Intermédiaire, je maîtrise les points de base', 'Avancé, je cherche à me perfectionner'].map((opt) => (
                 <label className="radio-opt" key={opt}>
                   <input type="radio" name="niveau" checked={niveau === opt} onChange={() => setNiveau(opt)} /> {opt}
                 </label>
@@ -147,7 +146,7 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
               <div className="step-inscr"><div className="step-inscr-num">1</div><div className="step-inscr-text"><strong>Vous envoyez ce formulaire</strong>Via WhatsApp directement</div></div>
               <div className="step-inscr"><div className="step-inscr-num">2</div><div className="step-inscr-text"><strong>Confirmation sous 24h</strong>Nous validons votre inscription</div></div>
               <div className="step-inscr"><div className="step-inscr-num">3</div><div className="step-inscr-text"><strong>Versement de l'acompte</strong>50% pour réserver votre place</div></div>
-              <div className="step-inscr"><div className="step-inscr-num">4</div><div className="step-inscr-text"><strong>La formation commence !</strong>On vous envoie le planning</div></div>
+              <div className="step-inscr"><div className="step-inscr-num">4</div><div className="step-inscr-text"><strong>La formation commence</strong>On vous envoie le planning</div></div>
             </div>
           </div>
 

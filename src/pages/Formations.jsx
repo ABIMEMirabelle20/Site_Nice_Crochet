@@ -6,9 +6,8 @@ export default function Formations({ goTo, goBack, onInscription }) {
   return (
     <div className="page active" id="page-formations">
       <div className="formation-hero">
-        <div className="section-label">Apprenez le crochet</div>
-        <h1>Nos <em>Formations</em></h1>
-        <p>Du débutant au niveau avancé — progressez à votre rythme, à Cotonou</p>
+        <h1>Nos Formations</h1>
+        <p>Du débutant au niveau avancé, à votre rythme, à Cotonou ou en ligne</p>
       </div>
 
       <BackButton label="Retour à l'accueil" onClick={() => goBack('accueil')} style={{ background: 'var(--cream)' }} />

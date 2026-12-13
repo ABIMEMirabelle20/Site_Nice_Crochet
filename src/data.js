@@ -14,24 +14,24 @@ export const collectionItems = [
 
 export const formations = [
   {
-    key:'niveau1', level:'Niveau 1 — Débutant', title:'Initiation au Crochet Moderne', price:5000,
+    key:'niveau1', level:'Niveau 1, débutant', title:'Initiation au Crochet Moderne', price:5000,
     desc:"Apprenez les bases du crochet avec style : techniques simples, matériels essentiels, et premiers modèles élégants pour bien débuter en toute confiance.",
     duree:'2 semaines', pubLabel:'Public', pubVal:'Absolus débutants',
     includes:['Supports pédagogiques','Matériel de démarrage','Suivi personnalisé'],
     niveau:'Débutant', cls:'fc-level1',
   },
   {
-    key:'niveau2', level:'Niveau 2 — Intermédiaire', title:'Création de Vêtements en Crochet', price:12000,
+    key:'niveau2', level:'Niveau 2, intermédiaire', title:'Création de Vêtements en Crochet', price:12000,
     desc:'Réalisez vos propres vêtements : hauts, robes, ensembles modernes. Techniques de couture et finitions professionnelles incluses pour un rendu impeccable.',
     duree:'4 semaines', pubLabel:'Prérequis', pubVal:'Niveau initiation acquis',
     includes:['Patrons & modèles exclusifs','Techniques de finition','Certificat de niveau'],
     niveau:'Intermédiaire', cls:'fc-level2',
   },
   {
-    key:'niveau3', level:'Niveau 3 — Avancé', title:'Techniques Avancées & Design Personnalisé', price:18000,
+    key:'niveau3', level:'Niveau 3, avancé', title:'Techniques Avancées & Design Personnalisé', price:18000,
     desc:'Maîtrisez le crochet professionnel : création sur mesure, combinaisons de points complexes, design tendance et finitions haute couture pour vous lancer.',
     duree:'6 semaines', pubLabel:'Prérequis', pubVal:'Niveau intermédiaire acquis',
-    includes:['Accès à tous les patrons','Coaching individuel','Diplôme Nice Crochet'],
+    includes:['Accès à tous les patrons','Coaching individuel','Diplôme Nice Création'],
     niveau:'Avancé', cls:'fc-level3',
   },
 ];

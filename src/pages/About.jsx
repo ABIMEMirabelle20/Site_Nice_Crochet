@@ -1,4 +1,3 @@
-import BackButton from '../components/BackButton';
 import { FooterSimple } from '../components/Footer';
 import niceCreationImage from '../ressources/photo7.jpg';
 
@@ -7,50 +6,34 @@ export default function About({ goTo, goBack }) {
     <div className="page active" id="page-apropos">
       <div className="about-hero">
         <div className="about-hero-content">
-          <div className="section-label">Notre histoire</div>
           <h1>
             À propos de<br />
-            <em>Nice Création</em>
+            Nice Création
           </h1>
         </div>
       </div>
-
-      <BackButton
-        label="Retour à l'accueil"
-        onClick={() => goBack('accueil')}
-      />
 
       <div className="about-body">
 
         {/* VISUEL */}
         <div className="about-visual reveal-left">
           <div className="about-visual-frame">
-            <div className="about-visual-pattern"></div>
-
             <img
               src={niceCreationImage}
               alt="Création artisanale Nice Création"
               className="about-visual-image"
             />
-
-            <div className="about-visual-accent"></div>
           </div>
 
-          <div className="about-visual-label">
-            Artisanat & passion
-          </div>
         </div>
 
         {/* TEXTE */}
         <div className="about-text reveal-right">
-          <div className="section-label">Qui sommes-nous</div>
 
           <h2>
             Une marque née<br />
-            d'une <em>ambition</em>
+            d'une ambition
           </h2>
-
-          <div className="section-divider"></div>
 
           <p>
             <strong>Nice Création</strong> est une marque béninoise née
@@ -62,15 +45,14 @@ export default function About({ goTo, goBack }) {
           <p>
             Chaque pièce faite main a une âme, une histoire, un amour unique.
             Mais derrière ces œuvres se cachent des heures de travail, des
-            nuits sans sommeil — mais surtout du raffinement, de la précision
+            nuits sans sommeil, mais surtout du raffinement, de la précision
             et de la justesse.
           </p>
 
           <p>
             Nous tissons avec soin des créations en crochet selon vos choix
             et désirs, sans oublier d'y ajouter une touche de raffinement
-            moderne. Rejoignez-nous dans ce voyage de créativité et
-            d'authenticité.
+            moderne.
           </p>
 
           <div className="timeline">
@@ -80,7 +62,7 @@ export default function About({ goTo, goBack }) {
               <div className="tl-content">
                 <strong>Les débuts</strong>
                 <p>
-                  Premiers points, premières créations — une passion qui
+                  Premiers points, premières créations, une passion qui
                   prend forme.
                 </p>
               </div>
@@ -102,7 +84,7 @@ export default function About({ goTo, goBack }) {
               <div className="tl-dot">3</div>
 
               <div className="tl-content">
-                <strong>Nice Crochet aujourd'hui</strong>
+                <strong>Nice Création aujourd'hui</strong>
                 <p>
                   Une marque reconnue, des formations, une communauté
                   qui grandit.
@@ -157,7 +139,7 @@ export default function About({ goTo, goBack }) {
         </div>
       </div>
 
-      <FooterSimple text="Fait main au Bénin" />
+      <FooterSimple />
     </div>
   );
 }
