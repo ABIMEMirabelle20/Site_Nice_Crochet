@@ -244,7 +244,7 @@ export default function Commander({
         );
 
         showToast(
-          'Paiement confirmé par notre système ✅'
+          'Paiement confirmé par notre système'
         );
 
         return;
@@ -616,7 +616,7 @@ export default function Commander({
                 }`,
                 `   — Prix : ${
                   prix > 0
-                    ? `${prix.toLocaleString()} FCFA`
+                    ? `${prix.toLocaleString('fr-FR')} FCFA`
                     : 'à définir'
                 }`,
               ]
@@ -648,7 +648,7 @@ export default function Commander({
     const acompteLine = !specialRequest
       ? `— Acompte (50%) : ${
           acompte > 0
-            ? `${acompte.toLocaleString()} FCFA versé via ${
+            ? `${acompte.toLocaleString('fr-FR')} FCFA versé via ${
                 depositInfo?.mode ||
                 'Mobile Money'
               } (numéro : ${tel})${refSuffix}`
@@ -660,19 +660,19 @@ export default function Commander({
       ? [
           `— Sous-total : ${
             sousTotal > 0
-              ? `${sousTotal.toLocaleString()} FCFA`
+              ? `${sousTotal.toLocaleString('fr-FR')} FCFA`
               : 'à définir'
           }`,
           `— Délai : ${
             delaiChoisi.label
           }${
             majoration > 0
-              ? ` (majoration +${majoration.toLocaleString()} FCFA)`
+              ? ` (majoration +${majoration.toLocaleString('fr-FR')} FCFA)`
               : ''
           }`,
           `— Total : ${
             total > 0
-              ? `${total.toLocaleString()} FCFA`
+              ? `${total.toLocaleString('fr-FR')} FCFA`
               : 'à définir'
           }`,
           acompteLine,
@@ -897,14 +897,14 @@ ${livraisonLine}`;
                   <div className="cart-item-head">
 
                     <div className="cart-item-title">
-                      <span className="cart-item-emoji">{item.emoji}</span>
+                      
                       {item.name}{' '}
 
                       <span className="cart-item-price">
                         —
                         {' '}
                         {prix > 0
-                          ? `${prix.toLocaleString()} FCFA`
+                          ? `${prix.toLocaleString('fr-FR')} FCFA`
                           : 'Prix à définir'}
                       </span>
 
@@ -1174,7 +1174,7 @@ ${livraisonLine}`;
                         onChange={handleSpecialImageChange}
                         hidden
                       />
-                      <span className="special-upload-icon">📷</span>
+                      
                       <span>Cliquez pour choisir une image</span>
                     </label>
                   ) : (
@@ -1475,7 +1475,7 @@ ${livraisonLine}`;
 
                     <div className="deposit-card-amount">
                       {total > 0
-                        ? `${acompte.toLocaleString()} FCFA`
+                        ? `${acompte.toLocaleString('fr-FR')} FCFA`
                         : '—'}
                     </div>
 
@@ -1552,7 +1552,7 @@ ${livraisonLine}`;
                         {depositInfo?.montant
                           ? `${Number(
                               depositInfo.montant
-                            ).toLocaleString()} FCFA`
+                            ).toLocaleString('fr-FR')} FCFA`
                           : ''}{' '}
                         reçu et vérifié
                         par notre système
@@ -1611,7 +1611,7 @@ ${livraisonLine}`;
                   ) > 0
                     ? `${parsePrice(
                         item.price
-                      ).toLocaleString()} FCFA`
+                      ).toLocaleString('fr-FR')} FCFA`
                     : 'à définir'}
                 </span>
               </div>
@@ -1619,7 +1619,7 @@ ${livraisonLine}`;
 
             {specialRequest && (
               <div className="recap-special">
-                <strong>✨ Création spéciale</strong>
+                <strong>Création spéciale</strong>
                 <span>Prix à définir après étude</span>
               </div>
             )}
@@ -1634,7 +1634,7 @@ ${livraisonLine}`;
 
                   <span>
                     +
-                    {majoration.toLocaleString()}{' '}
+                    {majoration.toLocaleString('fr-FR')}{' '}
                     FCFA
                   </span>
 
@@ -1650,7 +1650,7 @@ ${livraisonLine}`;
 
                 <span>
                   {total > 0
-                    ? `${total.toLocaleString()} FCFA`
+                    ? `${total.toLocaleString('fr-FR')} FCFA`
                     : '—'}
                 </span>
 
@@ -1670,13 +1670,13 @@ ${livraisonLine}`;
 
               <div className="acompte-amount">
                 {total > 0
-                  ? `${acompte.toLocaleString()} FCFA`
+                  ? `${acompte.toLocaleString('fr-FR')} FCFA`
                   : '—'}
               </div>
 
               <div className="acompte-detail">
                 {depositDeclared
-                  ? 'Paiement confirmé ✅'
+                  ? 'Paiement confirmé'
                   : 'Obligatoire pour réserver votre panier'}
               </div>
 

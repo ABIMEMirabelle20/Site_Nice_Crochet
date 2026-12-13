@@ -1,0 +1,377 @@
+/* Hallmark · shape: Feature Stack (atelier) · genre: editorial · theme: Loom (deal 1/3, seed handmade-crochet-clothing-wax-cf0a·7a89d475·2026-12-13·r0) · redesign: full
+ * hero: Ledge · nav: edge-aligned, wordmark left, links and one action right · footer: mast, the wordmark over three link columns and the newsletter · imagery: photographs, the owner's own 4 (photo14, photo5, photo6, photo7) · signature: the owner's own pieces, photographed in full colour on ecru · loom: ecru
+ * axes: light/roman-serif/cool · posture: committed · contrast: pass · fold: pass · job: buy · draw: 3d11fa · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, the four signature pieces have no photographs of their own; set them as a priced pattern-book list instead of pairing them with pictures of other pieces */
+
+/* Hallmark · dropped https://wa.me//2290159871071 · the double slash broke the footer WhatsApp link; it now points at https://wa.me/2290159871071 */
+/* Hallmark · dropped onClick={() => handleNav('accueil')} · the brand is now a link whose handler calls e.preventDefault() then handleNav('accueil'), the same destination */
+/* Hallmark · dropped photo14.jpg, photo7.jpg · replaced by the same photographs as resized WebP files in src/ressources/web */
+/* Hallmark · reworded "L'art du fait main, réinventé." to "L’art du fait main, réinventé." · 38i named the italic word; the head is now one roman line with a typographic apostrophe */
+/* Hallmark · reworded "Fait main, pièce par pièce", "Matières choisies, durables", "Séries limitées, uniques" from h4 to dt · the three values are now a definition list in the atelier pane, words unchanged */
+/* Hallmark · reworded "Née d'une ambition, devenue un savoir-faire." to a statement paragraph under the h2 "Qui nous sommes" · 54 named "Qui nous sommes" as an eyebrow over a figurative head */
+/* Hallmark · reworded "Transmettre le savoir-faire" to a lead under the h2 "Formations" · 54 named "Formations" as an eyebrow over a figurative head */
+/* Hallmark · reworded "Ce qu'on en dit" to "Ce qu’on en dit" · typographic apostrophe only */
+/* Hallmark · dropped "L'atelier, en images" · the photographs now sit beside "Un savoir-faire sans compromis", which names what they show */
+/* Hallmark · dropped onClick={() => slideTestimonials(-1)}, onClick={() => slideTestimonials(1)} · the four reviews now show at once in two columns, so the arrows had nothing left to move */
+/* Hallmark · dismissed 25 · the reviews are set in Caslon at 28 to 36px, display type where 30ch keeps each quote to three or four lines */
+/* Hallmark · waive 85 · the footer newsletter (Brevo form, EMAIL field) was on the original page · a redesign keeps the owner's wiring, so the Brevo sign-up stays in the footer mast */
+/* Hallmark · dismissed 23 · the indigo field is the one band Loom allows, under the committed posture the stamp declares */
+/* Hallmark · answered F3 · base.css sets text-wrap: balance on h1, h2 and h3, and .h-statement carries it */
+
+/* ---------- Page ---------- */
+.page.home {
+  animation: none;
+  padding-top: 88px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-weight: 400;
+  line-height: 1.55;
+}
+.home h3 {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--text-title);
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+.home .lead { color: var(--color-muted); }
+:where(.home) :where(ol, ul, dl, dd, figure, blockquote) { margin: 0; padding: 0; }
+:where(.home) :where(ol, ul) { list-style: none; }
+
+.h-section { padding-block: var(--section-gap); }
+.h-head { margin-bottom: var(--space-2xl); }
+.h-head h2 + .lead { margin-top: var(--space-md); }
+.h-head--split {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-md) var(--gap-columns);
+  align-items: end;
+}
+.h-head--split h2 { grid-column: 1 / span 6; }
+.h-head--split .lead { grid-column: 8 / span 5; margin-top: 0; }
+
+/* ---------- Hero: Ledge ---------- */
+.h-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: calc(100svh - 88px);
+  min-height: max(560px, calc(100svh - 88px));
+  overflow: hidden;
+  background: var(--color-ink);
+  isolation: isolate;
+}
+.h-hero-img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+  filter: saturate(0.94) contrast(0.98);
+}
+.h-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(to right, color-mix(in oklab, var(--color-ink) 52%, transparent) 0%, transparent 58%),
+    linear-gradient(to top, color-mix(in oklab, var(--color-ink) 66%, transparent) 0%, transparent 55%);
+}
+@media (min-width: 60rem) {
+  .h-hero-img { width: 125%; max-width: none; left: -25%; object-position: 50% 48%; }
+  .h-hero-scrim { background:
+    linear-gradient(to left, color-mix(in oklab, var(--color-ink) 62%, transparent) 0%, color-mix(in oklab, var(--color-ink) 30%, transparent) 40%, transparent 60%),
+    linear-gradient(to top, color-mix(in oklab, var(--color-ink) 40%, transparent) 0%, transparent 40%); }
+  .h-hero-inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+  .h-hero-inner > * { grid-column: 8 / -1; }
+}
+@media (max-width: 40rem) {
+  .h-hero-img { object-position: 50% 30%; }
+  .h-hero-scrim { background: linear-gradient(to top, color-mix(in oklab, var(--color-ink) 86%, transparent) 0%, color-mix(in oklab, var(--color-ink) 55%, transparent) 42%, transparent 68%); }
+}
+.h-hero-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: var(--space-3xl);
+  padding-bottom: var(--space-2xl);
+  color: var(--color-paper);
+}
+.h-hero h1 {
+  max-width: 12ch;
+  font-size: clamp(3rem, 4vw + 1rem, 5rem);
+  line-height: 1;
+  color: var(--color-paper);
+}
+.h-hero .h-hero-lead {
+  margin-top: var(--space-lg);
+  max-width: 40ch;
+  color: var(--color-paper);
+}
+.h-hero .nc-btn:focus-visible { outline-color: var(--color-paper); }
+.h-hero-actions { margin-top: var(--space-xl); display: flex; flex-wrap: wrap; gap: var(--space-md); }
+
+/* ---------- Les pièces signature: a priced list ---------- */
+.h-pieces-list { border-top: var(--rule-ink) solid var(--color-rule-ink); counter-reset: none; }
+.h-piece {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-xs) var(--gap-columns);
+  align-items: baseline;
+  padding-block: var(--space-xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.h-piece-name { grid-column: 1 / span 6; }
+.h-meta { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.h-piece-price {
+  grid-column: 8 / span 3;
+  justify-self: end;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.6vw + 1.2rem, 2.75rem);
+  line-height: 1;
+  letter-spacing: var(--tracking-display);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.h-piece .link-btn { grid-column: 11 / span 2; justify-self: end; }
+.h-after { margin-top: var(--space-xl); }
+
+/* ---------- L'atelier: Feature Stack ---------- */
+.h-atelier-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap-columns);
+  align-items: start;
+}
+.h-atelier-pane {
+  grid-column: 1 / span 5;
+  position: sticky;
+  top: calc(88px + var(--space-2xl));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-lg);
+}
+.h-atelier-quote { color: var(--color-ink-2); }
+.h-values { width: 100%; margin-top: var(--space-md); border-top: var(--rule-ink) solid var(--color-rule-ink); }
+.h-value { padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.h-value dt { font-weight: 500; font-size: var(--text-lg); line-height: 1.3; }
+.h-value dd { margin-top: var(--space-2xs); color: var(--color-muted); max-width: 44ch; }
+.h-atelier-photos {
+  grid-column: 7 / span 6;
+  display: grid;
+  gap: var(--space-xl);
+}
+.photo { margin: 0; border-radius: var(--radius-card); }
+.h-caption { margin-top: var(--space-sm); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); max-width: 52ch; }
+.h-atelier-photo { aspect-ratio: 4 / 5; }
+.h-atelier-photo > img { outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
+
+/* ---------- Sur mesure: the indigo band ---------- */
+.h-band { padding-block: var(--section-gap-s); }
+.band--indigo { background: var(--color-accent); color: var(--color-accent-ink); }
+.band--indigo h2 { color: var(--color-accent-ink); }
+.band--indigo .lead { color: var(--color-accent-ink); }
+.band--indigo :focus-visible { outline-color: var(--color-accent-ink); }
+.h-band-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-xl) var(--gap-columns);
+  align-items: start;
+}
+.h-band-grid > :first-child { grid-column: 1 / span 5; }
+.h-band-grid > :first-child .lead { margin-top: var(--space-md); }
+.h-band-body { grid-column: 7 / span 6; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-xl); }
+.h-questions { width: 100%; border-top: var(--rule-hair) solid color-mix(in oklab, var(--color-accent-ink) 45%, transparent); }
+.h-questions li {
+  padding-block: var(--space-md);
+  border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-accent-ink) 45%, transparent);
+  font-size: var(--text-lead);
+  line-height: 1.4;
+}
+
+/* ---------- Qui nous sommes ---------- */
+.h-about-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-lg) var(--gap-columns);
+  align-items: start;
+}
+.h-about-label { grid-column: 1 / span 4; }
+.h-about-body { grid-column: 5 / span 8; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
+.h-statement {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  line-height: 1.04;
+  letter-spacing: var(--tracking-display);
+  max-width: 16ch;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+/* ---------- Formations: rows on a sand paper ---------- */
+.h-formations { background: var(--color-sky); padding-block: var(--section-gap-s); }
+.h-rows-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-xl) var(--gap-columns);
+  align-items: start;
+}
+.h-rows-head { grid-column: 1 / span 4; }
+.h-rows-head .lead { margin-top: var(--space-md); }
+.h-rows-body { grid-column: 6 / span 7; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-xl); }
+.h-rows-intro { font-size: var(--text-lead); line-height: 1.45; max-width: 44ch; }
+.h-rows { width: 100%; border-top: var(--rule-ink) solid var(--color-rule-ink); }
+.h-rows li { padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.h-row-title { font-weight: 500; font-size: var(--text-title); line-height: 1.25; }
+
+/* ---------- Ce qu'on en dit ---------- */
+.h-figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: var(--space-2xl);
+  border-top: var(--rule-ink) solid var(--color-rule-ink);
+}
+.h-figure {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: var(--space-xs);
+  padding: var(--space-lg) var(--space-lg) var(--space-lg) 0;
+}
+.h-figure + .h-figure { padding-left: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
+.h-figure dt { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.h-figure dd {
+  font-family: var(--font-display);
+  font-size: var(--text-display-s);
+  line-height: 1;
+  letter-spacing: var(--tracking-display);
+}
+.h-quotes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-3xl);
+  margin-top: var(--space-2xl);
+}
+.h-quotes > li { padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.h-quote blockquote p {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 0.8vw + 1.4rem, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: var(--tracking-display);
+  text-wrap: pretty;
+  hanging-punctuation: first;
+  max-width: 30ch;
+}
+.h-quote figcaption { margin-top: var(--space-md); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+
+/* ---------- Le processus de commande ---------- */
+.h-process { padding-top: var(--section-gap-s); }
+.h-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-columns);
+  margin-top: var(--space-2xl);
+  counter-reset: step;
+}
+.h-steps li { counter-increment: step; padding-top: var(--space-lg); border-top: var(--rule-ink) solid var(--color-rule-ink); }
+.h-steps li::before {
+  content: counter(step);
+  display: block;
+  margin-bottom: var(--space-md);
+  font-family: var(--font-display);
+  font-size: var(--text-display-s);
+  line-height: 1;
+  color: var(--color-ink);
+}
+.h-steps p { margin-top: var(--space-xs); color: var(--color-muted); }
+
+/* ---------- Under 60rem ---------- */
+@media (max-width: 60rem) {
+  .h-head--split h2, .h-head--split .lead,
+  .h-atelier-pane, .h-atelier-photos,
+  .h-band-grid > :first-child, .h-band-body,
+  .h-about-label, .h-about-body,
+  .h-rows-head, .h-rows-body { grid-column: 1 / -1; }
+  .h-atelier-pane { position: static; }
+  .h-atelier-photos { gap: var(--space-xl); }
+  .h-piece-name { grid-column: 1 / -1; }
+  .h-piece-price { grid-column: 1 / span 8; }
+  .h-piece .link-btn { grid-column: 9 / span 4; }
+  .h-steps { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .h-quotes { grid-template-columns: minmax(0, 1fr); }
+  .h-piece-price { justify-self: start; }
+}
+@media (max-width: 40rem) {
+  .h-hero h1 { font-size: clamp(2.75rem, 11vw, 3.5rem); }
+  .h-figures { grid-template-columns: minmax(0, 1fr); }
+  .h-figure, .h-figure + .h-figure { padding: var(--space-md) 0; border-left: 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+  .h-statement { font-size: var(--text-display-s); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link-btn { transition: none; }
+  .link-btn:active { transform: none; }
+}
+
+/* Palette 2 « Pelote » : un pastel par section, jamais deux pastels côte à côte. */
+.h-atelier { background: var(--color-rose); }
+.h-process { background: var(--color-sky); padding-bottom: var(--section-gap-s); }
+/* Plus de grand aplat foncé : le bandeau sur-mesure passe en rose, texte nuit. */
+.band--indigo { background: var(--color-sun); color: var(--color-ink); }
+.band--indigo h2, .band--indigo .lead { color: var(--color-ink); }
+.band--indigo :focus-visible { outline-color: var(--color-ink); }
+.band--indigo .h-questions, .band--indigo .h-questions li { border-color: color-mix(in oklab, var(--color-ink) 35%, transparent); }
+.band--indigo .nc-btn--on-band { background: var(--color-ink); color: var(--color-paper); border-color: var(--color-ink); }
+.band--indigo .nc-btn--on-band:hover { background: var(--color-ink-2); border-color: var(--color-ink-2); }
+
+
+/* ---------- Nos créations : quatre photos portrait, décalées ---------- */
+.h-head--rule {
+  display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap;
+  gap: var(--space-md) var(--space-lg);
+  padding-bottom: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule-ink);
+}
+.h-cats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
+.h-cat:nth-child(even) { margin-top: var(--space-2xl); }
+.h-cat-link { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.h-cat-link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
+.h-cat-photo { display: block; aspect-ratio: 3 / 4; overflow: hidden; }
+.h-cat-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-long) var(--ease-out); }
+.h-cat-link:hover .h-cat-photo img { transform: scale(1.03); }
+.h-cat-foot {
+  display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm);
+  margin-top: var(--space-md); padding-top: var(--space-sm);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+.h-cat-name { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.15; }
+.h-cat-more { font-size: var(--text-sm); color: var(--color-muted); text-decoration: underline; text-underline-offset: 4px; }
+.h-cat-link:hover .h-cat-more { color: var(--color-ink); }
+
+/* ---------- Les pièces signature : grille produits ---------- */
+.h-cats + .h-pieces { padding-top: 0; }
+.h-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); }
+.h-product { display: flex; flex-direction: column; align-items: center; gap: var(--space-xs); text-align: center; }
+.h-product-media { position: relative; width: 100%; aspect-ratio: 3 / 4; display: grid; place-items: center; margin-bottom: var(--space-sm); }
+.h-product-media.tone-0 { background: var(--color-rose); }
+.h-product-media.tone-1 { background: var(--color-sky); }
+.h-product-media.tone-2 { background: var(--color-sun); }
+.h-product-mark { width: 88px; height: auto; opacity: 0.8; }
+.h-product-tag {
+  position: absolute; top: var(--space-sm); left: var(--space-sm);
+  padding: var(--space-3xs) var(--space-xs);
+  font-size: var(--text-xs); font-weight: 500;
+  background: var(--color-paper); color: var(--color-ink);
+}
+.h-product-name { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; line-height: 1.3; }
+.h-product-price { font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 60rem) {
+  .h-cats-grid, .h-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .h-cat:nth-child(even) { margin-top: var(--space-xl); }
+  .h-cat-name { font-size: var(--text-lg); }
+}
+.h-product-media .h-product-mark { position: static; width: 88px; height: auto; max-width: 40%; }

@@ -20,14 +20,14 @@ export default function Formations({ goTo, goBack, onInscription }) {
               <div className="formation-card-header">
                 <div className="formation-level-tag">{f.level}</div>
                 <h3>{f.title}</h3>
-                <div className="formation-big-price"><sup>FCFA</sup>{f.price.toLocaleString()}</div>
+                <div className="formation-big-price"><sup>FCFA</sup>{f.price.toLocaleString('fr-FR')}</div>
               </div>
               <div className="formation-card-body">
                 <p className="formation-desc">{f.desc}</p>
                 <div className="formation-details">
-                  <div className="fd-row"><div className="fd-icon">⏱</div><span className="fd-label">Durée</span><span className="fd-val">{f.duree}</span></div>
-                  <div className="fd-row"><div className="fd-icon">👤</div><span className="fd-label">{f.pubLabel}</span><span className="fd-val">{f.pubVal}</span></div>
-                  <div className="fd-row"><div className="fd-icon">📍</div><span className="fd-label">Lieu</span><span className="fd-val">Cotonou / En ligne</span></div>
+                  <div className="fd-row"><span className="fd-label">Durée</span><span className="fd-val">{f.duree}</span></div>
+                  <div className="fd-row"><span className="fd-label">{f.pubLabel}</span><span className="fd-val">{f.pubVal}</span></div>
+                  <div className="fd-row"><span className="fd-label">Lieu</span><span className="fd-val">Cotonou / En ligne</span></div>
                 </div>
               </div>
               <div className="formation-includes">

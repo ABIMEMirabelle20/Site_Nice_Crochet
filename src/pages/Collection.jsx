@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import BackButton from '../components/BackButton';
 import { FooterSimple } from '../components/Footer';
 import { collectionItems } from '../data';
+import monogram from '../ressources/web/monogram-ink.png';
 
 const FILTERS = [
   { key: 'all', label: 'Tout' },
@@ -110,21 +111,13 @@ export default function Collection({
         </div>
       </div>
 
-      {/* RETOUR */}
+      {/* RETOUR + PANIER, sur une seule ligne */}
+      <div className="collection-toolbar">
       <BackButton
         label="Retour à l'accueil"
         onClick={() => goBack('accueil')}
       />
 
-      {/* PANIER */}
-      <div
-        className="back-wrap"
-        style={{
-          display: 'flex',
-          justifyContent: 'flex-end',
-          paddingTop: '.5rem',
-        }}
-      >
         <button
           className="btn"
           onClick={() => goTo('commander')}
@@ -168,14 +161,14 @@ export default function Collection({
               onClick={() => toggleExpand(item.name)}
             >
               <div className="product-img-wrap">
+                {/* Emplacement photo : en attendant la photo de la pièce, le monogramme. */}
                 <div className="product-placeholder">
-                  {item.emoji}
+                  <img src={monogram} alt="" className="product-mark" width="88" height="88" />
                 </div>
 
                 {item.badge && (
                   <div
                     className="product-badge"
-                    style={{ background: item.bc }}
                   >
                     {item.badge}
                   </div>
@@ -264,7 +257,7 @@ export default function Collection({
           </div>
 
           <div className="special-request-info">
-            <span className="special-request-icon" aria-hidden="true">🧶</span>
+            
             <div className="special-request-info-title">
               À savoir
             </div>
@@ -282,7 +275,7 @@ export default function Collection({
         </div>
       </section>
 
-      <FooterSimple text="Fait main avec ❤" />
+      <FooterSimple text="Fait main au Bénin" />
     </div>
   );
 }

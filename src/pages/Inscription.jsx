@@ -59,10 +59,10 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
       <BackButton label="Retour aux formations" onClick={() => goBack('formations')} />
 
       <div className="inscr-resume">
-        <div className="inscr-resume-card"><div className="rc-icon">📚</div><div><div className="rc-label">Formation</div><div className="rc-val">{formation.title}</div></div></div>
-        <div className="inscr-resume-card"><div className="rc-icon">🎯</div><div><div className="rc-label">Niveau</div><div className="rc-val">{formation.niveau}</div></div></div>
-        <div className="inscr-resume-card"><div className="rc-icon">⏱</div><div><div className="rc-label">Durée</div><div className="rc-val">{formation.duree}</div></div></div>
-        <div className="inscr-resume-card"><div className="rc-icon">💰</div><div><div className="rc-label">Tarif</div><div className="rc-val">{prixTotal.toLocaleString()} FCFA</div></div></div>
+        <div className="inscr-resume-card"><div><div className="rc-label">Formation</div><div className="rc-val">{formation.title}</div></div></div>
+        <div className="inscr-resume-card"><div><div className="rc-label">Niveau</div><div className="rc-val">{formation.niveau}</div></div></div>
+        <div className="inscr-resume-card"><div><div className="rc-label">Durée</div><div className="rc-val">{formation.duree}</div></div></div>
+        <div className="inscr-resume-card"><div><div className="rc-label">Tarif</div><div className="rc-val">{prixTotal.toLocaleString('fr-FR')} FCFA</div></div></div>
       </div>
 
       {/* Grille à 4 blocs (form / récap / validation / infos) plutôt que
@@ -115,11 +115,11 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
             <div className="sidebar-recap">
               <div className="sidebar-recap-row"><span>Formation</span><span>{formation.title}</span></div>
               <div className="sidebar-recap-row"><span>Durée</span><span>{formation.duree}</span></div>
-              <div className="sidebar-recap-row total"><span>Tarif total</span><span>{prixTotal.toLocaleString()} FCFA</span></div>
+              <div className="sidebar-recap-row total"><span>Tarif total</span><span>{prixTotal.toLocaleString('fr-FR')} FCFA</span></div>
             </div>
             <div className="acompte-box">
               <div className="acompte-box-label">Acompte à verser</div>
-              <div className="acompte-amount">{acompte.toLocaleString()} FCFA</div>
+              <div className="acompte-amount">{acompte.toLocaleString('fr-FR')} FCFA</div>
               <div className="acompte-detail">50% du tarif dû avant le début de la formation</div>
             </div>
             <div className="payment-methods">

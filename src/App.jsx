@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import Loader from './components/Loader';
 import Navbar from './components/Navbar';
 import Toast from './components/Toast';
 import CartSidebar from './components/CartSidebar';
@@ -231,8 +230,6 @@ export default function App() {
 
   return (
     <>
-      <Loader />
-
       <Navbar
         page={page}
         goTo={goTo}

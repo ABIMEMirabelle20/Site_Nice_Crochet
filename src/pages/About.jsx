@@ -70,7 +70,7 @@ export default function About({ goTo, goBack }) {
             Nous tissons avec soin des créations en crochet selon vos choix
             et désirs, sans oublier d'y ajouter une touche de raffinement
             moderne. Rejoignez-nous dans ce voyage de créativité et
-            d'authenticité. 🧶
+            d'authenticité.
           </p>
 
           <div className="timeline">
@@ -113,25 +113,21 @@ export default function About({ goTo, goBack }) {
 
           <div className="about-values">
             <div className="about-value">
-              <div className="about-value-icon">❤️</div>
               <h4>Passion</h4>
               <p>Chaque maille est posée avec amour</p>
             </div>
 
             <div className="about-value">
-              <div className="about-value-icon">🎯</div>
               <h4>Précision</h4>
               <p>Finitions impeccables, toujours</p>
             </div>
 
             <div className="about-value">
-              <div className="about-value-icon">🌿</div>
               <h4>Durabilité</h4>
               <p>Matières de qualité, production raisonnée</p>
             </div>
 
             <div className="about-value">
-              <div className="about-value-icon">💎</div>
               <h4>Unicité</h4>
               <p>Séries limitées, pièces exclusives</p>
             </div>
@@ -161,7 +157,7 @@ export default function About({ goTo, goBack }) {
         </div>
       </div>
 
-      <FooterSimple text="Fait main avec ❤ au Bénin" />
+      <FooterSimple text="Fait main au Bénin" />
     </div>
   );
 }
