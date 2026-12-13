@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import BackButton from '../components/BackButton';
 import { FooterSimple } from '../components/Footer';
 import { collectionItems } from '../data';
 import monogram from '../ressources/web/monogram-ink.png';
@@ -107,13 +106,8 @@ export default function Collection({
         </div>
       </div>
 
-      {/* RETOUR + PANIER, sur une seule ligne */}
+      {/* PANIER, aligné à droite */}
       <div className="collection-toolbar">
-      <BackButton
-        label="Retour à l'accueil"
-        onClick={() => goBack('accueil')}
-      />
-
         <button
           className="btn"
           onClick={() => goTo('commander')}

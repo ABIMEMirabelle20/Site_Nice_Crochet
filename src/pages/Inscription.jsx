@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import BackButton from '../components/BackButton';
 import { WHATSAPP_NUMBER } from '../data';
 
 export default function Inscription({ goTo, goBack, formation, showToast }) {
@@ -16,7 +15,6 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
   if (!formation) {
     return (
       <div className="page active" id="page-inscription">
-        <BackButton label="Retour aux formations" onClick={() => goBack('formations')} />
         <div style={{ padding: '4rem clamp(1.5rem,6vw,5rem)' }}>
           <p>Veuillez d'abord sélectionner une formation.</p>
         </div>
@@ -54,8 +52,6 @@ export default function Inscription({ goTo, goBack, formation, showToast }) {
           <p>Remplissez le formulaire, nous confirmons votre place sous 24 h</p>
         </div>
       </div>
-
-      <BackButton label="Retour aux formations" onClick={() => goBack('formations')} />
 
       <div className="inscr-resume">
         <div className="inscr-resume-card"><div><div className="rc-label">Formation</div><div className="rc-val">{formation.title}</div></div></div>

@@ -1,4 +1,3 @@
-import BackButton from '../components/BackButton';
 import { FooterSimple } from '../components/Footer';
 import { formations } from '../data';
 
@@ -9,8 +8,6 @@ export default function Formations({ goTo, goBack, onInscription }) {
         <h1>Nos Formations</h1>
         <p>Du débutant au niveau avancé, à votre rythme, à Cotonou ou en ligne</p>
       </div>
-
-      <BackButton label="Retour à l'accueil" onClick={() => goBack('accueil')} style={{ background: 'var(--cream)' }} />
 
       <div className="formations-container">
         <div className="formations-grid-new">

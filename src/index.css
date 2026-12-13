@@ -2061,3 +2061,5 @@ body .acompte-box,body .recap-contact,body .order-recap .acompte-box,body .sideb
 .step-inscr-text strong{letter-spacing:0;font-size:.95rem;color:var(--text);font-weight:500}
 .order-section-title .os-num{background:none;color:var(--text);border:1px solid var(--chocolate);font-variant-numeric:tabular-nums}
 @media (max-width:640px){ .page{padding-top:64px} nav{height:64px} }
+.collection-toolbar{justify-content:flex-end}
+.inscr-resume{margin-top:3rem}
